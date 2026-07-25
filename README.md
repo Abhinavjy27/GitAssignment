@@ -21,3 +21,6 @@ node backend/server.js
 3. Open http://localhost:3000 in your browser.
 
 Git Lab Task 2 
+hi
+practicing git diff
+git restore

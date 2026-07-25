@@ -1,4 +1,0 @@
-Project notes:
-- backend/server.js serves the frontend files and a simple /api/status endpoint.
-- frontend/index.html provides a minimal page with one button.
-- frontend/script.js calls the status endpoint and displays the result.

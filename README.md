@@ -24,3 +24,4 @@ Git Lab Task 2
 hi
 practicing git diff
 git restore
+changes in readme 
